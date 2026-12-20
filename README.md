@@ -2,9 +2,11 @@
 
 <img src="man/figures/logo.png" align="right" width="140" alt="tidyhwsd logo" />
 
-Tidyverse-friendly access to the Harmonized World Soil Database (HWSD) v2.0.
+**用 R 按经纬度提取 HWSD 2.0 土壤属性。** 下方示例在同一位置查询砂粒含量和水浸提 pH。用 `hwsd_extract()` 获取主要土壤组分的属性，用 `hwsd_compose()` 按组分占比加权。两种结果的含义不同，报告时请注明方法。
 
-Website: https://rimagination.github.io/tidyhwsd
+**Extract soil properties from the Harmonized World Soil Database (HWSD) v2.0 in R.** Compare dominant-component values with share-weighted estimates at the same coordinates. The example uses `SAND` and `PH_WATER` for the D1 layer.
+
+[文档与教程 / Documentation](https://rimagination.github.io/tidyhwsd)
 
 ## Installation
 

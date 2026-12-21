@@ -2,6 +2,8 @@
   <img src="man/figures/logo.png" alt="tidyhwsd" width="112">
 </p>
 
+<div align="center">
+
 # tidyhwsd
 
 **简体中文** · [English](./README.md)
@@ -9,6 +11,8 @@
 **在 R 中按经纬度或范围提取 HWSD 2.0 土壤属性。** 用同一个采样点，对照主要土壤组分的属性和按各组分占比加权的结果。
 
 [文档与教程](https://rimagination.github.io/tidyhwsd) · [提取示例](#提取一个点的土壤属性)
+
+</div>
 
 ## 快速开始
 

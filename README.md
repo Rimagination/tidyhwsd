@@ -1,8 +1,10 @@
+<p align="center">
+  <img src="man/figures/logo.png" alt="tidyhwsd" width="112">
+</p>
+
 # tidyhwsd
 
 [简体中文](./README.zh-CN.md) · **English**
-
-<img src="man/figures/logo.png" align="right" width="140" alt="tidyhwsd logo" />
 
 **Extract soil properties from the Harmonized World Soil Database (HWSD) v2.0 in R.** Query a point or region and compare the dominant soil component with estimates weighted by component share.
 
